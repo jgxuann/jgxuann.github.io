@@ -83,7 +83,17 @@ def fetch_profile(profile_id):
 def main():
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
     print(f"Fetching Google Scholar profile {PROFILE_ID}...")
-    total_citations, papers = fetch_profile(PROFILE_ID)
+    try:
+        total_citations, papers = fetch_profile(PROFILE_ID)
+    except (requests.RequestException, RuntimeError) as error:
+        if not OUTPUT.is_file():
+            raise
+        # Scholar routinely blocks shared GitHub-hosted runner IPs. Citation
+        # freshness is best-effort, so retain the last known-good committed
+        # export instead of turning a transient upstream block into a failed
+        # repository workflow or overwriting it with empty data.
+        logging.warning("Citation refresh skipped; keeping existing data: %s", error)
+        return False
 
     payload = {
         "source": "Google Scholar",
@@ -96,6 +106,7 @@ def main():
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Saved {len(papers)} paper citation counts to {OUTPUT}")
+    return True
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 {
   "source": "Google Scholar",
   "profile_id": "IaBa8RAAAAAJ",
-  "updated_at": "2026-12-05T22:34:04.827394+00:00",
-  "total_citations": 67,
+  "updated_at": "2026-12-06T22:35:27.825952+00:00",
+  "total_citations": 68,
   "papers": {
     "When Trust Collides: Exploring Human-LLM Cooperation Intention through the Prisoner’s Dilemma": 26,
     "ChemistryVR: Enhancing Educational Experiences through Virtual Chemistry Lab Simulations": 15,
@@ -10,7 +10,7 @@
     "Effective Fixed-Time Control for Constrained Nonlinear System": 5,
     "Blending Social Interaction Realms: Harmonizing Online and Offline Interactions through Augmented Reality": 5,
     "Cooperative Switched Formation Control of Autonomous Vehicles: An Event-triggered Approach to Input Saturation and Time-delay Challenges": 4,
-    "Flow-Aware Diffusion for Real-Time VR Restoration: Mitigating Cybersickness with Enhanced Spatiotemporal Coherence": 2,
-    "QA-MoE: Towards a Continuous Reliability Spectrum with Quality-Aware Mixture of Experts for Robust Multimodal Sentiment Analysis": 1
+    "QA-MoE: Towards a Continuous Reliability Spectrum with Quality-Aware Mixture of Experts for Robust Multimodal Sentiment Analysis": 2,
+    "Flow-Aware Diffusion for Real-Time VR Restoration: Mitigating Cybersickness with Enhanced Spatiotemporal Coherence": 2
   }
 }

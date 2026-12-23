@@ -1,15 +1,15 @@
 {
   "source": "Google Scholar",
   "profile_id": "IaBa8RAAAAAJ",
-  "updated_at": "2026-12-22T21:12:56.108906+00:00",
-  "total_citations": 71,
+  "updated_at": "2026-12-23T21:00:10.161963+00:00",
+  "total_citations": 72,
   "papers": {
     "When Trust Collides: Exploring Human-LLM Cooperation Intention through the Prisoner’s Dilemma": 26,
     "ChemistryVR: Enhancing Educational Experiences through Virtual Chemistry Lab Simulations": 16,
     "IAD-Net: A Plug-and-Play Incongruence-Aware Decoupling Module for Multimodal Emotion Recognition": 9,
+    "QA-MoE: Towards a Continuous Reliability Spectrum with Quality-Aware Mixture of Experts for Robust Multimodal Sentiment Analysis": 5,
     "Effective Fixed-Time Control for Constrained Nonlinear System": 5,
     "Blending Social Interaction Realms: Harmonizing Online and Offline Interactions through Augmented Reality": 5,
-    "QA-MoE: Towards a Continuous Reliability Spectrum with Quality-Aware Mixture of Experts for Robust Multimodal Sentiment Analysis": 4,
     "Cooperative Switched Formation Control of Autonomous Vehicles: An Event-triggered Approach to Input Saturation and Time-delay Challenges": 4,
     "Flow-Aware Diffusion for Real-Time VR Restoration: Mitigating Cybersickness with Enhanced Spatiotemporal Coherence": 2
   }
